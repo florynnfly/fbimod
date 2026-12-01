@@ -1,4 +1,4 @@
-# FBI-MOD
+# fbimod
 
 **Versiune: 1.8.6 | SA:MP | B-Zone RPG | MoonLoader**
 
